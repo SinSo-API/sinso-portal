@@ -1,0 +1,5 @@
+{
+  "name": "SinSo Song Suggestion & Management",
+  "description": "A retro-styled, pastel-themed song suggestion portal for external users and a robust management dashboard for admins to curate the SinSo song database.",
+  "requestFramePermissions": []
+}

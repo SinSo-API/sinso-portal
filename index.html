@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SinSo Portal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=VT323&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Space Mono', monospace;
+            background-color: #fefae0; /* Soft Pastel Cream */
+            color: #1a1a1a;
+        }
+        .retro-title {
+            font-family: 'VT323', monospace;
+        }
+        .neo-brutalism {
+            box-shadow: 6px 6px 0px 0px rgba(0,0,0,1);
+            border: 3px solid black;
+        }
+        .neo-brutalism-sm {
+            box-shadow: 3px 3px 0px 0px rgba(0,0,0,1);
+            border: 2px solid black;
+        }
+        .neo-brutalism-hover:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 8px 8px 0px 0px rgba(0,0,0,1);
+        }
+        .neo-brutalism-active:active {
+            transform: translate(2px, 2px);
+            box-shadow: 2px 2px 0px 0px rgba(0,0,0,1);
+        }
+        /* Custom scrollbar for retro feel */
+        ::-webkit-scrollbar {
+            width: 14px;
+            height: 14px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #fefae0;
+            border: 2px solid #000;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #a0c4ff;
+            border: 3px solid #000;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #fdffb6;
+        }
+        ::-webkit-scrollbar-corner {
+            background: #000;
+        }
+        /* Firefox scrollbar */
+        * {
+            scrollbar-width: thin;
+            scrollbar-color: #a0c4ff #fefae0;
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="overflow-x-hidden">
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
